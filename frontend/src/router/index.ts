@@ -52,6 +52,14 @@ const router = createRouter({
     {
       path: "/login",
       name: "login",
+      component: () => import("../views/auth/CastlersLogin.vue"),
+      meta: { requiresAuth: false, requiresInit: false }
+    },
+    // The previous login page is kept untouched and reachable for comparison
+    // and as a fallback. /register (invitation landing) still uses it.
+    {
+      path: "/login/classic",
+      name: "loginClassic",
       component: () => import("../views/auth/Login.vue"),
       meta: { requiresAuth: false, requiresInit: false }
     },
