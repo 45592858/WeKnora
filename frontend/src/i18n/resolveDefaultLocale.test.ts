@@ -3,6 +3,11 @@ import { test } from 'node:test'
 
 import { BUILT_IN_DEFAULT, resolveDefaultLocale } from './resolveDefaultLocale.ts'
 
+test('built-in default locale is English for first-time visitors', () => {
+  assert.equal(BUILT_IN_DEFAULT, 'en-US')
+  assert.equal(resolveDefaultLocale(), 'en-US')
+})
+
 test('resolveDefaultLocale prefers runtime over build-time default', () => {
   assert.equal(resolveDefaultLocale('en-US', 'ru-RU'), 'en-US')
 })

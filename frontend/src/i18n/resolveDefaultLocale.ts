@@ -1,7 +1,9 @@
 export const SUPPORTED_LOCALES = ['zh-CN', 'zh-TW', 'en-US', 'ru-RU', 'ko-KR', 'ja-JP'] as const
 export type SupportedLocale = (typeof SUPPORTED_LOCALES)[number]
 
-export const BUILT_IN_DEFAULT: SupportedLocale = 'zh-CN'
+// First-time visitors get the English UI. A stored locale (or a deployment
+// DEFAULT_LOCALE) still takes precedence, so existing choices are preserved.
+export const BUILT_IN_DEFAULT: SupportedLocale = 'en-US'
 
 function isSupportedLocale(value: string): value is SupportedLocale {
   return (SUPPORTED_LOCALES as readonly string[]).includes(value)

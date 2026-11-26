@@ -45,9 +45,9 @@ test('lazy i18n loads active locale on demand and switches languages cleanly', a
   assert.equal(isLocaleLoaded('ja-JP'), false)
 
   const initial = await initI18n()
-  assert.equal(initial, 'zh-CN')
-  assert.equal(isLocaleLoaded('zh-CN'), true)
-  assert.equal(i18n.global.t('common.close'), '关闭')
+  assert.equal(initial, 'en-US')
+  assert.equal(isLocaleLoaded('en-US'), true)
+  assert.equal(i18n.global.t('common.close'), 'Close')
 
   const switched = await setI18nLanguage('en-US')
   assert.equal(switched, 'en-US')
@@ -107,8 +107,8 @@ test('normalizeMainLocale resolves BCP-47 tags and Traditional Chinese variants'
   assert.equal(normalizeMainLocale('ja'), 'ja-JP')
   assert.equal(normalizeMainLocale('ko'), 'ko-KR')
   assert.equal(normalizeMainLocale('ru'), 'ru-RU')
-  assert.equal(normalizeMainLocale('unknown-tag'), 'zh-CN')
-  assert.equal(normalizeMainLocale(''), 'zh-CN')
+  assert.equal(normalizeMainLocale('unknown-tag'), 'en-US')
+  assert.equal(normalizeMainLocale(''), 'en-US')
 })
 
 test('domain-split locale layout has disjoint namespaces and round-trips losslessly', async () => {
