@@ -513,7 +513,7 @@ onBeforeUnmount(() => {
       background: transparent;
       color: var(--c-ink);
       font: inherit;
-      font-size: var(--app-text-sm);
+      font-size: var(--app-text-md);
       font-weight: 500;
       cursor: pointer;
     }
@@ -584,7 +584,7 @@ onBeforeUnmount(() => {
   .brand-lockup {
     display: inline-flex;
     flex-direction: column;
-    gap: 15px;
+    gap: 11px;
     width: max-content;
     max-width: 100%;
     color: inherit;
@@ -593,7 +593,7 @@ onBeforeUnmount(() => {
 
   .brand-wordmark {
     display: block;
-    width: 186px;
+    width: 176px;
     max-width: 100%;
     height: auto;
   }
@@ -601,18 +601,18 @@ onBeforeUnmount(() => {
   .brand-legal {
     display: flex;
     flex-direction: column;
-    gap: 3px;
-    font-size: calc(var(--app-text-2xs) - 0.5px);
+    gap: 2px;
+    font-size: var(--app-text-xs);
     font-weight: 500;
-    line-height: 1.55;
-    letter-spacing: 0.13em;
+    line-height: 1.6;
+    letter-spacing: 0.075em;
     text-transform: uppercase;
-    color: rgba(255, 255, 255, 0.5);
+    color: rgba(255, 255, 255, 0.56);
   }
 
   .brand-legal-cn {
-    font-size: var(--app-text-2xs);
-    letter-spacing: 0.16em;
+    font-size: var(--app-text-sm);
+    letter-spacing: 0.1em;
   }
 
   .brand-copy {
@@ -627,12 +627,12 @@ onBeforeUnmount(() => {
     align-items: center;
     gap: 12px;
     margin: 0 0 24px;
-    font-size: var(--app-text-2xs);
+    font-size: var(--app-text-xs);
     font-weight: 600;
-    line-height: 1.4;
-    letter-spacing: 0.19em;
+    line-height: 1.5;
+    letter-spacing: 0.18em;
     text-transform: uppercase;
-    color: rgba(255, 255, 255, 0.58);
+    color: rgba(255, 255, 255, 0.6);
   }
 
   .eyebrow-rule {
@@ -665,9 +665,9 @@ onBeforeUnmount(() => {
   .brand-lede {
     max-width: 470px;
     margin: 0 0 38px;
-    font-size: var(--app-text-lg);
+    font-size: var(--app-text-xl);
     line-height: 1.72;
-    color: rgba(255, 255, 255, 0.65);
+    color: rgba(255, 255, 255, 0.68);
   }
 
   .brand-points {
@@ -683,17 +683,17 @@ onBeforeUnmount(() => {
       gap: 17px;
       padding: 14px 0;
       border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-      font-size: var(--app-text-md);
-      line-height: 1.45;
+      font-size: var(--app-text-base);
+      line-height: 1.5;
       letter-spacing: 0.01em;
-      color: rgba(255, 255, 255, 0.82);
+      color: rgba(255, 255, 255, 0.84);
     }
   }
 
   .point-index {
     flex: none;
     font-family: var(--display-font);
-    font-size: var(--app-text-2xs);
+    font-size: var(--app-text-xs);
     font-weight: 600;
     letter-spacing: 0.12em;
     color: var(--c-orange);
@@ -705,11 +705,11 @@ onBeforeUnmount(() => {
     gap: 24px;
     padding-top: 18px;
     border-top: 1px solid rgba(255, 255, 255, 0.1);
-    font-size: calc(var(--app-text-2xs) - 0.5px);
-    line-height: 1.5;
-    letter-spacing: 0.11em;
+    font-size: var(--app-text-xs);
+    line-height: 1.6;
+    letter-spacing: 0.08em;
     text-transform: uppercase;
-    color: rgba(255, 255, 255, 0.42);
+    color: rgba(255, 255, 255, 0.46);
   }
 
   /* Right form panel */
@@ -747,7 +747,7 @@ onBeforeUnmount(() => {
 
   .form-sub {
     margin: 0 0 32px;
-    font-size: var(--app-text-md);
+    font-size: var(--app-text-base);
     line-height: 1.6;
     color: var(--c-muted);
   }
@@ -762,7 +762,7 @@ onBeforeUnmount(() => {
     label {
       display: block;
       margin-bottom: 8px;
-      font-size: var(--app-text-sm);
+      font-size: var(--app-text-md);
       font-weight: 600;
       line-height: 1.4;
       letter-spacing: 0.015em;
@@ -826,7 +826,7 @@ onBeforeUnmount(() => {
 
   .field-error {
     margin: 7px 0 0;
-    font-size: var(--app-text-sm);
+    font-size: var(--app-text-md);
     line-height: 1.45;
     color: #b3261e;
   }
@@ -880,7 +880,7 @@ onBeforeUnmount(() => {
     border: 1px solid #f3cdc7;
     border-radius: var(--app-radius-md);
     background: #fdf3f1;
-    font-size: var(--app-text-sm);
+    font-size: var(--app-text-md);
     line-height: 1.55;
     color: #982d20;
     animation: alert-in 0.18s ease-out;
@@ -985,7 +985,7 @@ onBeforeUnmount(() => {
     align-items: center;
     gap: 13px;
     margin: 24px 0 15px;
-    font-size: var(--app-text-2xs);
+    font-size: var(--app-text-xs);
     font-weight: 500;
     letter-spacing: 0.13em;
     text-transform: uppercase;
@@ -1013,7 +1013,7 @@ onBeforeUnmount(() => {
     background: #fff;
     color: var(--c-ink);
     font: inherit;
-    font-size: var(--app-text-md);
+    font-size: var(--app-text-base);
     font-weight: 600;
     cursor: pointer;
     transition: border-color var(--app-motion-fast) ease, background var(--app-motion-fast) ease;
@@ -1041,7 +1041,7 @@ onBeforeUnmount(() => {
     margin: 26px 0 0;
     padding-top: 18px;
     border-top: 1px solid var(--c-line);
-    font-size: var(--app-text-sm);
+    font-size: var(--app-text-md);
     line-height: 1.6;
     color: #6f7c86;
 
@@ -1067,7 +1067,7 @@ onBeforeUnmount(() => {
     flex-wrap: wrap;
     gap: 8px;
     margin-bottom: 7px;
-    font-size: var(--app-text-xs);
+    font-size: var(--app-text-sm);
     line-height: 1.5;
     color: #8b97a1;
 
@@ -1096,7 +1096,7 @@ onBeforeUnmount(() => {
 
   .foot-copy {
     margin: 0;
-    font-size: var(--app-text-2xs);
+    font-size: var(--app-text-xs);
     line-height: 1.55;
     letter-spacing: 0.045em;
     color: #7d8993;
@@ -1114,18 +1114,26 @@ onBeforeUnmount(() => {
       font-size: var(--login-headline-compact);
     }
 
-    .brand-lede {
-      font-size: var(--app-text-base);
+    .brand-eyebrow {
+      letter-spacing: 0.14em;
+    }
+
+    .brand-points {
+      display: none;
     }
 
     .brand-foot {
       flex-direction: column;
       gap: 6px;
     }
+
+    .foot-suffix {
+      display: none;
+    }
   }
 
   /* Keep the split layout usable on short laptop viewports. */
-  @media (max-height: 740px) and (min-width: 901px) {
+  @media (max-height: 780px) and (min-width: 901px) {
     .brand-panel {
       padding-top: 40px;
       padding-bottom: 24px;
@@ -1141,6 +1149,8 @@ onBeforeUnmount(() => {
     }
 
     .brand-lede {
+      font-size: var(--app-text-lg);
+      line-height: 1.6;
       margin-bottom: 0;
     }
 
@@ -1214,7 +1224,7 @@ onBeforeUnmount(() => {
     }
 
     .brand-wordmark {
-      width: 150px;
+      width: 142px;
     }
 
     .brand-legal {
@@ -1292,15 +1302,11 @@ onBeforeUnmount(() => {
     .form-foot {
       padding-top: 16px;
     }
-
-    .foot-suffix {
-      display: none;
-    }
   }
 
   @media (max-width: 380px) {
     .brand-wordmark {
-      width: 132px;
+      width: 125px;
     }
 
     .brand-head {
